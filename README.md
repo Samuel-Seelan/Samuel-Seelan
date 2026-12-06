@@ -9,6 +9,8 @@ Data Science graduate from Northeastern University (Khoury College, 2026), based
 
 ## Featured projects
 
+- [DeepSee: Diver Hand Signal Classification](https://github.com/Samuel-Seelan/deepsee-diver-signal-classification): ResNet18 classifier for 16 underwater hand signals, 63% to 98% test accuracy
+- [Breast Cancer Semantic Segmentation](https://github.com/Samuel-Seelan/breast-cancer-semantic-segmentation): Swin transformer segmenting 21 tissue classes, halving critical-class false negatives
 - [Chomp: Learning vs. Search](https://github.com/Samuel-Seelan/chomp-learning-vs-search): tabular Q-learning vs. memoized minimax, and when each one wins
 - [Air Quality Dashboard](https://github.com/Samuel-Seelan/Air-Quality-Dashboard): Dash and Plotly dashboard on Google's Air Quality API, deployed on Heroku
 - [Media Bias Sentiment Analysis](https://github.com/Samuel-Seelan/2024-Media-Bias-Analysis-Platform): NLP framework comparing coverage across news outlets
